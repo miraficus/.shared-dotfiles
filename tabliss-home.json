@@ -1,1 +1,353 @@
-{"autoHideSettings":false,"background":{"display":{"blur":0,"luminosity":-0.2,"nightDim":false,"nightEnd":"05:00","nightStart":"21:00","scale":true},"id":"iRTN8KdTl3Hy","key":"background/unsplash"},"data/8Da_sO4bA2SK":{"items":[{"contents":"Opravit Auto","id":"18aYLK6N8_c5XjoSxE3NP","completed":false,"completedAt":null}],"keyBind":"T","show":9},"data/8ZN4sWt3MCgP":{"columns":3,"linkOpenStyle":false,"links":[{"IconStringIco":"https://icafm.ihost.com/maximo/webclient/images/maximo-icon.ico?v2","conserveAspectRatio":true,"customHeight":25,"customWidth":25,"icon":"_favicon_google","id":"mee00zrspknvuolrq690","name":"SKT","url":"https://sktorrent.eu/"},{"icon":"_favicon_google","id":"mee00zrsi1o60cv1e091","lastUsed":1754308812108,"name":"OSU!","url":"https://osu.ppy.sh/"},{"icon":"_favicon_google","id":"mee00zrsjnag7qjoxu2","lastUsed":1747663007481,"name":"G2A","url":"https://www.g2a.com/"},{"icon":"_favicon_google","id":"mee00zrsb76jzuw3w5n3","name":"Games Planet","url":"https://us.gamesplanet.com/"},{"icon":"_favicon_duckduckgo","id":"mee00zrsgen83morbd94","lastUsed":1746786233776,"name":"Aukro","url":"https://aukro.cz"},{"icon":"_favicon_google","id":"mee00zrs31yfd243q485","name":"Dropbox","url":"https://dropbox.com"},{"icon":"_favicon_google","id":"mee00zrsvfi2ap419sc6","name":"Spotify","url":"https://spotify.com"},{"icon":"_favicon_google","id":"mee00zrse2t8radcyr7","name":"IDOS","url":"https://idos.idnes.cz/vlakyautobusymhdvse/spojeni/"},{"icon":"_favicon_google","id":"mee00zrsob4of4xg6v8","lastUsed":1752320211384,"name":"Youtube","url":"https://www.youtube.com/"},{"IconStringIco":"https://miraficus.github.io/RadioPlayer/assets/favicon_black.svg","conserveAspectRatio":false,"customHeight":25,"customWidth":25,"icon":"_custom_ico","id":"mee00zrsz4pspkt81a9","lastUsed":1752641418936,"name":"Radio Player","url":"https://miraficus.github.io/RadioPlayer/"},{"icon":"_favicon_google","id":"mee00zrsrv6hw4hdnfp10","name":"DeepL","url":"https://www.deepl.com/translator"},{"icon":"_favicon_google","id":"mee00zrslrjw2istffh11","name":"Seznam","url":"https://www.seznam.cz/"},{"icon":"_favicon_google","id":"mee00zrsb0kdaaty7zj12","lastUsed":1755337885924,"name":"Github","url":"https://github.com/miraficus"},{"icon":"_favicon_google","id":"mee00zrs0ptpih3jopg13","name":"Reddit","url":"https://reddit.com/"},{"IconStringIco":"https://xcancel.com/favicon-32x32.png","customHeight":25,"customWidth":25,"icon":"_custom_ico","id":"mee00zrswfazthsr3o14","lastUsed":1744526974548,"name":"Nitter","url":"https://xcancel.com/"},{"icon":"_favicon_google","id":"mee00zrslh3s5z0g1a15","name":"Messenger","url":"https://www.messenger.com"},{"icon":"_favicon_google","id":"mee00zrsvo4gh4gcjfm16","name":"Thingiverse","url":"https://www.thingiverse.com/"},{"id":"mee72h5wj89brus6qj","url":"https://makerworld.com/cs","name":"Maker World","icon":"_favicon_google"}],"visible":true,"linksNumbered":false},"data/Y4JZ3bN72jiT":{"latitude":49.1952,"longitude":16.608,"name":"Brno","showDetails":true,"units":"si"},"data/default-time":{"hour12":false,"mode":"digital","showDate":true,"showDayPeriod":true,"showMinutes":true,"showSeconds":false,"timeZone":null},"data/iRTN8KdTl3Hy":{"by":"collections","collections":"GtpJvZa7SUY","featured":false,"locationSource":"google-maps","paused":false,"search":"https://unsplash.com/photos/snow-covered-mountain-during-a-twilight-sky-O0R5XZfKUGQ","timeout":604800,"topics":["bo8jQKTaE0Y"]},"data/nyrt-7PvBOj8":{"columns":5,"linkOpenStyle":false,"links":[{"icon":"_feather","iconifyIdentifier":"feather:","iconifyValue":"search","id":"mee00zrry07ljqx0wak0","lastUsed":1755342261855,"name":"Google","url":"https://google.cz/"},{"icon":"_feather","iconifyIdentifier":"feather:","iconifyValue":"mail","id":"mee00zrritxlbaj6zih1","name":"Gmail","url":"https://mail.google.com/mail/?tab=rm&ogbl"},{"icon":"_feather","iconifyIdentifier":"feather:","iconifyValue":"map-pin","id":"mee00zrrrr1920pn65r2","lastUsed":1750308632438,"name":"Mapy","url":"https://maps.google.com"},{"icon":"_feather","iconifyIdentifier":"feather:","iconifyValue":"book","id":"mee00zrr50ugmifouhu3","lastUsed":1755334540592,"name":"Překladač","url":"https://translate.google.cz/?hl=cs"},{"icon":"_feather","iconifyIdentifier":"feather:","iconifyValue":"image","id":"mee00zrrviq92kba8t4","name":"Obrázky","url":"https://www.google.com/imghp?hl=cs&tab=ri&ogbl"}],"visible":true},"focus":false,"hideSettingsIcon":false,"highlightingEnabled":true,"locale":"cs","settingsIconPosition":"topLeft","themePreference":"system","timeZone":null,"widget/0dmJY5XU0tHA":null,"widget/49A5lCpcdBlf":null,"widget/8Da_sO4bA2SK":{"display":{"position":"middleLeft"},"id":"8Da_sO4bA2SK","key":"widget/todo","order":5},"widget/8ZN4sWt3MCgP":{"display":{"position":"middleCentre"},"id":"8ZN4sWt3MCgP","key":"widget/links","order":4},"widget/M-umO68512aJ":null,"widget/Uty2pE-_xNnf":null,"widget/Y4JZ3bN72jiT":{"display":{"fontSize":40,"fontWeight":100,"position":"topRight"},"id":"Y4JZ3bN72jiT","key":"widget/weather","order":3},"widget/aciC2-h_ttUC":null,"widget/default-greeting":null,"widget/default-time":{"display":{"fontSize":26,"fontWeight":100,"position":"topRight"},"id":"default-time","key":"widget/time","order":1},"widget/ioRJ4NFhgHm5":null,"widget/jLPcuxIpyWV2":null,"widget/nyrt-7PvBOj8":{"display":{"fontSize":18,"fontWeight":100,"position":"topCentre"},"id":"nyrt-7PvBOj8","key":"widget/links","order":0},"widget/p30lyEmp4Dsm":null,"widget/vbgqi1VE1Cg2":{"display":{"fontSize":34,"position":"middleCentre"},"id":"vbgqi1VE1Cg2","key":"widget/search","order":2},"version":3}
+{
+  "widget/nyrt-7PvBOj8": {
+    "display": {
+      "fontSize": 18,
+      "fontWeight": 100,
+      "position": "topCentre"
+    },
+    "id": "nyrt-7PvBOj8",
+    "key": "widget/links",
+    "order": 0
+  },
+  "background": {
+    "display": {
+      "blur": 0,
+      "luminosity": -0.2,
+      "nightDim": false,
+      "nightEnd": "05:00",
+      "nightStart": "21:00",
+      "scale": true
+    },
+    "id": "iRTN8KdTl3Hy",
+    "key": "background/unsplash"
+  },
+  "widget/default-time": {
+    "display": {
+      "fontSize": 26,
+      "fontWeight": 100,
+      "position": "topRight"
+    },
+    "id": "default-time",
+    "key": "widget/time",
+    "order": 1
+  },
+  "widget/default-greeting": null,
+  "settingsIconPosition": "topLeft",
+  "locale": "cs",
+  "timeZone": null,
+  "widget/p30lyEmp4Dsm": null,
+  "widget/vbgqi1VE1Cg2": {
+    "display": {
+      "fontSize": 34,
+      "position": "middleCentre"
+    },
+    "id": "vbgqi1VE1Cg2",
+    "key": "widget/search",
+    "order": 2
+  },
+  "data/Y4JZ3bN72jiT": {
+    "latitude": 49.1952,
+    "longitude": 16.608,
+    "name": "Brno",
+    "showDetails": true,
+    "units": "si"
+  },
+  "data/default-time": {
+    "hour12": false,
+    "mode": "digital",
+    "showDate": true,
+    "showDayPeriod": true,
+    "showMinutes": true,
+    "showSeconds": false,
+    "timeZone": null
+  },
+  "focus": false,
+  "data/8Da_sO4bA2SK": {
+    "items": [
+      {
+        "contents": "Objednaný USBC na PS Vita",
+        "id": "H5SQu06jfNod7RWVR4B86",
+        "completed": true,
+        "completedAt": "2025-09-29T18:56:10.261Z"
+      },
+      {
+        "contents": "Kickstarter Smith Blade",
+        "id": "2u8qKPFQy-AMTYHyv2uQc",
+        "completed": false,
+        "completedAt": null
+      }
+    ],
+    "keyBind": "T",
+    "show": 9
+  },
+  "widget/Y4JZ3bN72jiT": {
+    "display": {
+      "fontSize": 40,
+      "fontWeight": 100,
+      "position": "topRight",
+      "isEditingPosition": false
+    },
+    "id": "Y4JZ3bN72jiT",
+    "key": "widget/weather",
+    "order": 3
+  },
+  "autoHideSettings": false,
+  "hideSettingsIcon": true,
+  "data/vbgqi1VE1Cg2": {
+    "searchEngine": "default",
+    "suggestionsQuantity": 4,
+    "keyBind": "G",
+    "placeholderText": "Vyhledávat..."
+  },
+  "highlightingEnabled": true,
+  "themePreference": "system",
+  "widget/r7lw6Q04VNXy": null,
+  "data/nyrt-7PvBOj8": {
+    "columns": 5,
+    "linkOpenStyle": false,
+    "links": [
+      {
+        "icon": "_feather",
+        "iconifyIdentifier": "feather:",
+        "iconifyValue": "search",
+        "id": "mee00zrry07ljqx0wak0",
+        "lastUsed": 1776760508878,
+        "name": "Google",
+        "url": "https://google.cz/"
+      },
+      {
+        "icon": "_feather",
+        "iconifyIdentifier": "feather:",
+        "iconifyValue": "mail",
+        "id": "mee00zrritxlbaj6zih1",
+        "name": "Gmail",
+        "url": "https://mail.google.com/mail/?tab=rm&ogbl",
+        "lastUsed": 1768056313570
+      },
+      {
+        "icon": "_feather",
+        "iconifyIdentifier": "feather:",
+        "iconifyValue": "map-pin",
+        "id": "mee00zrrrr1920pn65r2",
+        "lastUsed": 1775944417436,
+        "name": "Mapy",
+        "url": "https://maps.google.com"
+      },
+      {
+        "icon": "_feather",
+        "iconifyIdentifier": "feather:",
+        "iconifyValue": "book",
+        "id": "mee00zrr50ugmifouhu3",
+        "lastUsed": 1775513987655,
+        "name": "Překladač",
+        "url": "https://translate.google.cz/?hl=cs"
+      },
+      {
+        "icon": "_feather",
+        "iconifyIdentifier": "feather:",
+        "iconifyValue": "image",
+        "id": "mee00zrrviq92kba8t4",
+        "name": "Obrázky",
+        "url": "https://www.google.com/imghp?hl=cs&tab=ri&ogbl",
+        "lastUsed": 1771796155300
+      }
+    ],
+    "visible": true
+  },
+  "widget/jLPcuxIpyWV2": null,
+  "widget/0dmJY5XU0tHA": null,
+  "widget/49A5lCpcdBlf": null,
+  "widget/8Da_sO4bA2SK": {
+    "display": {
+      "position": "middleLeft"
+    },
+    "id": "8Da_sO4bA2SK",
+    "key": "widget/todo",
+    "order": 5
+  },
+  "widget/M-umO68512aJ": null,
+  "widget/Uty2pE-_xNnf": null,
+  "widget/aciC2-h_ttUC": null,
+  "widget/ioRJ4NFhgHm5": null,
+  "data/8ZN4sWt3MCgP": {
+    "columns": 3,
+    "linkOpenStyle": false,
+    "links": [
+      {
+        "IconStringIco": "",
+        "conserveAspectRatio": true,
+        "customHeight": 25,
+        "customWidth": 25,
+        "icon": "_favicon_google",
+        "id": "mee00zrspknvuolrq690",
+        "name": "SKT",
+        "url": "https://sktorrent.eu/",
+        "lastUsed": 1771436114336
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsi1o60cv1e091",
+        "lastUsed": 1754308812108,
+        "name": "OSU!",
+        "url": "https://osu.ppy.sh/"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsjnag7qjoxu2",
+        "lastUsed": 1747663007481,
+        "name": "G2A",
+        "url": "https://www.g2a.com/"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsb76jzuw3w5n3",
+        "name": "Games Planet",
+        "url": "https://us.gamesplanet.com/",
+        "lastUsed": 1772918827239
+      },
+      {
+        "icon": "_favicon_duckduckgo",
+        "id": "mee00zrsgen83morbd94",
+        "lastUsed": 1766002946195,
+        "name": "Aukro",
+        "url": "https://aukro.cz"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrs31yfd243q485",
+        "name": "Dropbox",
+        "url": "https://dropbox.com"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsvfi2ap419sc6",
+        "name": "Spotify",
+        "url": "https://spotify.com"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrse2t8radcyr7",
+        "name": "IDOS",
+        "url": "https://idos.idnes.cz/vlakyautobusymhdvse/spojeni/"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsob4of4xg6v8",
+        "lastUsed": 1776684846244,
+        "name": "Youtube",
+        "url": "https://www.youtube.com/"
+      },
+      {
+        "IconStringIco": "https://miraficus.github.io/RadioPlayer/assets/favicon_black.svg",
+        "conserveAspectRatio": false,
+        "customHeight": 25,
+        "customWidth": 25,
+        "icon": "_custom_ico",
+        "id": "mee00zrsz4pspkt81a9",
+        "lastUsed": 1769030830200,
+        "name": "Radio Player",
+        "url": "https://miraficus.github.io/RadioPlayer/"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsrv6hw4hdnfp10",
+        "name": "DeepL",
+        "url": "https://www.deepl.com/translator"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrslrjw2istffh11",
+        "name": "Seznam",
+        "url": "https://www.seznam.cz/",
+        "lastUsed": 1763666605891
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsb0kdaaty7zj12",
+        "lastUsed": 1776494422743,
+        "name": "Github",
+        "url": "https://github.com/miraficus"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrs0ptpih3jopg13",
+        "name": "Reddit",
+        "url": "https://reddit.com/"
+      },
+      {
+        "IconStringIco": "https://xcancel.com/favicon-32x32.png",
+        "customHeight": 25,
+        "customWidth": 25,
+        "icon": "_custom_ico",
+        "id": "mee00zrswfazthsr3o14",
+        "lastUsed": 1776760882978,
+        "name": "Nitter",
+        "url": "https://xcancel.com/"
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrslh3s5z0g1a15",
+        "name": "Messenger",
+        "url": "https://www.messenger.com",
+        "lastUsed": 1776685709240
+      },
+      {
+        "icon": "_favicon_google",
+        "id": "mee00zrsvo4gh4gcjfm16",
+        "name": "Thingiverse",
+        "url": "https://www.thingiverse.com/",
+        "lastUsed": 1768131937167
+      },
+      {
+        "id": "mee72h5wj89brus6qj",
+        "url": "https://makerworld.com/cs",
+        "name": "Maker World",
+        "icon": "_favicon_google",
+        "lastUsed": 1774377974284
+      }
+    ],
+    "visible": true,
+    "linksNumbered": false
+  },
+  "widget/8ZN4sWt3MCgP": {
+    "display": {
+      "position": "middleCentre",
+      "fontWeight": 300
+    },
+    "id": "8ZN4sWt3MCgP",
+    "key": "widget/links",
+    "order": 4
+  },
+  "widget/DlvSLvpuDn2B": {
+    "id": "DlvSLvpuDn2B",
+    "key": "widget/css",
+    "order": 6,
+    "display": {
+      "position": "middleCentre"
+    }
+  },
+  "data/DlvSLvpuDn2B": {
+    "input": "/* Fonts */\n\n@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');\n\nbody {\n  font-family: \"Open Sans\", sans-serif;\n  font-optical-sizing: auto;\n}\n\n/* Top Links */\n\n.Slot.topCentre .Widget.weight-override{\n  font-weight: 400 !important;\n}\n\n/* Links */\n\n.Link {\n  display: inline-flex !important;\n  align-items: center !important;\n  line-height: 0 !important;\n  margin-bottom: 8px !important;\n}\n\n.Link i {\n  display: flex !important; \n  align-items: center !important;\n  margin-top: 2px;\n}\n\n/* Search */\n\n.Widget .Search input {\n  font-weight: lighter !important;\n}\n\n/* Time Digital */\n\n.Time.Digital h1 {\n  text-align: center;\n}\n\n.Time h3 {\n  text-transform: capitalize !important;\n}\n\n/* Weather */\n\n.Weather .summary {\n  float:left\n}\n\n.Weather .summary svg {\n  margin-left: 5px;\n  margin-right: 0.3em;\n}\n\n.Weather .summary span {\n  margin-top: -5px;\n}\n\n/* TODO */\n\n.Todo > div:not(.TodoList) {\n  opacity: 0;\n}\n\n.Todo:hover > div:not(.TodoList) {\n  opacity: 1;\n}\n\n/* Unsplash Info */\n\n.info-bar {\n  text-transform: capitalize;\n}\n\n/* Settings */\n\n.plane {\n  border-radius: 0px 0px 0px 0px !important; \n}\n\n/* Changes */\n\n/*\n\n-Changed font to Open Sans\n-Changed font weight for the top links.\n-Aligned links better with icons\n-Changed font weight for search field\n-Changed the time to be aligned to center and capitalized the date\n-Tweaked the location of the weather summary\n-Changed the opacity of the todo buttons to 0. Hover brings opacity to 1\n-Capitalized the background info\n-Removed radius of settings panel\n\n*/\n"
+  },
+  "data/iRTN8KdTl3Hy": {
+    "by": "search",
+    "collections": "GtpJvZa7SUY",
+    "featured": false,
+    "locationSource": "google-maps",
+    "paused": false,
+    "search": "https://unsplash.com/photos/snow-covered-mountain-during-a-twilight-sky-O0R5XZfKUGQ",
+    "timeout": 604800,
+    "topics": [
+      "bo8jQKTaE0Y"
+    ],
+    "showControls": false,
+    "showTitle": true
+  },
+  "favicon": {
+    "mode": "default",
+    "url": "",
+    "data": null
+  },
+  "accent": "#3498db",
+  "version": 3
+}
